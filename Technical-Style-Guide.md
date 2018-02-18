@@ -1,6 +1,6 @@
-# Project Structure and Code Style
+## Project Structure and Code Style
 
-## General
+### General
 
 Style guide for Angular 2: [https://angular.io/styleguide](https://angular.io/styleguide)
 
@@ -10,13 +10,13 @@ All code should follow Angular 2 style guide. Also, all code in ts should pass l
 
 Files related to Ionic should be generated through Ionic CLI.
 
-## Naming
+### Naming
 
-### Files and Folders
+#### Files and Folders
 
 For all files, use lowercase naming. Link words with `-`. File and folder names should describe its code exactly.
 
-### In Code
+#### In Code
 
 Use upper camel case for Class. Use lower camel case for fields and functions.
 
@@ -37,7 +37,7 @@ For HTML, we don't set restrictions. The only rule is: keep a good indentation f
 
 Beautify tools like `TypescriptFormatter`, `SassConvert`, `JS Beautify` are recommended for keeping clean code.
 
-### Comments
+#### Comments
 
 Commenting is not compelling, but recommended.
 
@@ -47,7 +47,7 @@ Comment before functions is good, but not in functions.
 
 **Use `TODO` in comments for unfinished work.**
 
-# Collaboration Norms
+## Collaboration Norms
 
 We use slice branches for our development flow. Which is:
 
@@ -56,6 +56,6 @@ We use slice branches for our development flow. Which is:
 * All branches passed unit test will be merged into `develop` branch, for user testing
 * A stable `develop` branch will be merged into `master` branch at the end of every sprite/milestone
 
-# Testing
+## Testing
 
 We use `Karma`, `Jasmine` and `Protractor` for unit testing and e2e testing.
