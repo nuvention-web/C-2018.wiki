@@ -1,6 +1,6 @@
 # Project Structure and Code Style
 
-### General
+## General
 
 Style guide for Angular 2: [https://angular.io/styleguide](https://angular.io/styleguide)
 
@@ -10,13 +10,13 @@ All code should follow Angular 2 style guide. Also, all code in ts should pass l
 
 Files related to Ionic should be generated through Ionic CLI.
 
-### Naming
+## Naming
 
-#### Files and Folders
+### Files and Folders
 
 For all files, use lowercase naming. Link words with `-`. File and folder names should describe its code exactly.
 
-#### In Code
+### In Code
 
 Use upper camel case for Class. Use lower camel case for fields and functions.
 
@@ -31,17 +31,17 @@ Also, use appropriate names for your fields and functions. They should directly 
 
 Keep linting your code by using tslint for typescript code.
 
-For SCSS, use scss-lint for linting, style is configured already in project.
+For SCSS, use scss-lint for linting, style is configured already in the project.
 
 For HTML, we don't set restrictions. The only rule is: keep a good indentation for reading.
 
 Beautify tools like `TypescriptFormatter`, `SassConvert`, `JS Beautify` are recommended for keeping clean code.
 
-#### Comments
+### Comments
 
 Commenting is not compelling, but recommended.
 
-Comment shouldn't be the main part of the code. Let code itself explain what's happening.
+Comments shouldn't be the main part of the code. Let code itself explain what's happening.
 
 Comment before functions is good, but not in functions.
 
