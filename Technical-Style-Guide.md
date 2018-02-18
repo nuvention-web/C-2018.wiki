@@ -59,3 +59,7 @@ We use slice branches for our development flow. Which is:
 ## Testing
 
 We use `Karma`, `Jasmine` and `Protractor` for unit testing and e2e testing.
+
+## Known Bugs
+
+When using live testing feature, Ionic won't pack cordova. Follow this [issue](https://github.com/ionic-team/ionic-app-scripts/issues/467) to solve it;
