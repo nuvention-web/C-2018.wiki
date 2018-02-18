@@ -1,6 +1,4 @@
-# Technical Style Guide
-
-## Project Structure and Code Style
+# Project Structure and Code Style
 
 ### General
 
@@ -49,7 +47,7 @@ Comment before functions is good, but not in functions.
 
 **Use `TODO` in comments for unfinished work.**
 
-## Collaboration Norms
+# Collaboration Norms
 
 We use slice branches for our development flow. Which is:
 
@@ -58,6 +56,6 @@ We use slice branches for our development flow. Which is:
 * All branches passed unit test will be merged into `develop` branch, for user testing
 * A stable `develop` branch will be merged into `master` branch at the end of every sprite/milestone
 
-## Testing
+# Testing
 
 We use `Karma`, `Jasmine` and `Protractor` for unit testing and e2e testing.
