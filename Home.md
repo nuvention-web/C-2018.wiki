@@ -5,3 +5,18 @@ Coinscious Wiki
 [Product Architecture](https://github.com/nuvention-web/C-2018/wiki/Product-Architecture)
 
 [Technical Style Guide](https://github.com/nuvention-web/C-2018/wiki/Technical-Style-Guide)
+
+## Running on Device
+
+After cloning the repo to local. Run those ionic CLI commands to set up the project.
+
+> sudo npm install -g ionic cordova
+> ionic start
+
+Run on your device with these commands:
+
+For Android:
+> ionic cordova run android
+
+For iOS:
+> ionic cordova run ios
