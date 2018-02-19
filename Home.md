@@ -10,13 +10,19 @@ Coinscious Wiki
 
 After cloning the repo to local. Run those ionic CLI commands to set up the project.
 
-> sudo npm install -g ionic cordova
-> ionic start
+```
+sudo npm install -g ionic cordova
+ionic start
+```
 
 Run on your device with these commands:
 
 For Android:
-> ionic cordova run android
+```
+ionic cordova run android
+```
 
 For iOS:
-> ionic cordova run ios
+```
+ionic cordova run ios
+```
