@@ -10,7 +10,7 @@ Coinscious Wiki
 
 ## Running on Device
 
-After cloning the repo to local. Run those ionic CLI commands to set up the project. We suggest using `develop` branch.
+After cloning the repo to local. Run those ionic CLI commands to set up the project. We recommend using `develop` branch.
 
 ```
 $ git checkout develop
@@ -34,5 +34,14 @@ $ ionic cordova build ios
 ```
 
 Find `Coinscious.xcworkspace` under `<$ProjectRoot>/platforms/ios/`, build and run the app through XCode.
+
+### Using the app
+
+* Use email `test@test.com` and password `testpass` to sign into the app.
+* Use email `user_good` and password `pass_good` to bind bank account.
+* Unbind the bank account by tapping on the menu button on the top left corner => Unbind.
+* Sign out by tapping on the sign out button on the top right corner.
+
+### Support
 
 Contact Jianyou Fang `jianyoufang2020@u.northwestern.edu` for support if you find any trouble with running the app.
