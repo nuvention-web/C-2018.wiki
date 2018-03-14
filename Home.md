@@ -10,9 +10,10 @@ Coinscious Wiki
 
 ## Running on Device
 
-After cloning the repo to local. Run those ionic CLI commands to set up the project.
+After cloning the repo to local. Run those ionic CLI commands to set up the project. We suggest using `develop` branch.
 
 ```
+$ git checkout develop
 $ sudo npm install -g ionic cordova
 $ ionic start
 ```
