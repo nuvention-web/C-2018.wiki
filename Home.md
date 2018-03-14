@@ -25,6 +25,13 @@ $ ionic cordova run android
 ```
 
 For iOS:
+
+Build the app first:
+
 ```
-$ ionic cordova run ios
+$ ionic cordova build ios
 ```
+
+Find `Coinscious.xcworkspace` under `<$ProjectRoot>/platforms/ios/`, build and run the app through XCode.
+
+Contact Jianyou Fang `jianyoufang2020@u.northwestern.edu` for support if you find any trouble with running the app.
